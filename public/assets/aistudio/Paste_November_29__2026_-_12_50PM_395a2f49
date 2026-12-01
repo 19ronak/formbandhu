@@ -1,0 +1,709 @@
+# MASTER WEBSITE BUILDING RULES — NO AI-SLOP DESIGN OR FUNCTIONALITY
+
+Build the requested website/application as a genuinely well-designed, professionally engineered product. The final result must feel like something an experienced human designer and developer deliberately designed, built, tested, and refined — not a generic AI-generated website.
+
+Follow every requirement below. These are mandatory design, development, security, functionality, and quality standards.
+
+---
+
+## 1. VISUAL DESIGN — REMOVE GENERIC AI DESIGN
+
+Do NOT use the following unless explicitly required by the project:
+
+- Rainbow gradients, aurora gradients, multicolor gradients, gradients used as decoration, or gradient backgrounds on text.
+- Glassmorphism, frosted-glass UI, excessive transparency, backdrop blur, or translucent panels stacked on top of each other.
+- Neon glows, glowing buttons, glowing borders, glowing text, light beams, or decorative lighting effects.
+- Oversized rounded corners on everything. Do not apply 20px, 24px, 32px, or pill-shaped corners indiscriminately.
+- Generic AI-generated 3D blobs, abstract floating spheres, decorative rings, random particles, floating geometric objects, or meaningless background shapes.
+- Generic AI illustrations, plastic-looking 3D characters, fake stock visuals, unnecessary illustrations, or decorative images that add no value.
+- Excessive shadows, layered shadows, fake depth, or shadow effects applied to every element.
+- Floating elements that exist only to make a page appear futuristic.
+- Random decorative icons, emojis, or symbols in place of meaningful design.
+- Excessive borders around every element.
+- Excessive cards, card grids, card-within-card layouts, or unnecessary containers.
+- Decorative lines, dividers, and separators that do not improve readability.
+- Fake dashboard charts, meaningless statistics, fabricated activity, or fake analytics.
+- Artificially spacious layouts where empty space has no purpose.
+- Overly compressed layouts where everything is crammed together.
+- A generic centered hero containing a large headline, subtitle, and two generic CTA buttons.
+- Copying the typical AI website structure of Hero → Logos → Features → Testimonials → Pricing → FAQ → Footer without considering the actual product.
+- Template-like sections that are added merely because they are common on SaaS websites.
+
+Design according to the actual purpose, audience, functionality, and content of the application.
+
+The interface should have a deliberate visual focal point, balanced composition, natural spacing, realistic content density, and an identifiable design personality.
+
+Do not make every page look identical.
+
+---
+
+## 2. COLORS — USE A CONTROLLED COLOR SYSTEM
+
+- Use a restrained, intentional color palette.
+- Use one primary accent color throughout the interface.
+- Use neutral colors for the majority of the interface: background, surfaces, typography, borders, and secondary elements.
+- Do not use multiple competing accent colors.
+- Do not use washed-out pastel palettes that reduce clarity or readability.
+- Do not use colors simply because they look futuristic.
+- Avoid excessively saturated backgrounds.
+- Do not use colored backgrounds for every section.
+- Do not use gradients as a shortcut for visual appeal.
+- Do not introduce random colors for buttons, cards, charts, or icons.
+- Use semantic colors only when justified: error, warning, success, informational status.
+- Maintain WCAG AA contrast for normal text wherever reasonably applicable.
+- Ensure text remains readable across light and dark surfaces.
+- Color must communicate purpose, hierarchy, or state — not serve as random decoration.
+
+Create a consistent color system and reuse it throughout the application.
+
+---
+
+## 3. TYPOGRAPHY — ESTABLISH A REAL HIERARCHY
+
+- Use no more than two font families unless the project has a justified typographic requirement.
+- Prefer a practical, readable font rather than trendy typography.
+- Establish a consistent typographic scale.
+- Clearly distinguish headings, subheadings, body text, captions, labels, metadata, and buttons.
+- Do not use excessively thin typography for body text.
+- Do not make everything bold.
+- Do not use excessively oversized headings.
+- Do not make body text unnecessarily small.
+- Do not use letter-spacing excessively.
+- Avoid uppercase text everywhere.
+- Do not randomly change font sizes, font weights, or font families.
+- Maintain readable line lengths.
+- Use consistent heading styles across pages.
+- Use typographic hierarchy rather than excessive colors, borders, and boxes to create visual emphasis.
+
+Typography must feel intentional and functional.
+
+---
+
+## 4. SPACING AND LAYOUT
+
+- Follow a consistent 4px spacing system, preferably using multiples of 4.
+- Use consistent padding, margins, gaps, section spacing, and alignment.
+- Do not create random spacing values throughout the interface.
+- Avoid uneven alignment between components.
+- Do not use arbitrary margins to force components into position.
+- Do not create unnecessarily tall pages.
+- Do not create excessively narrow content areas.
+- Do not make all content full-width.
+- Avoid horizontal overflow.
+- Avoid overlapping components.
+- Avoid unnecessary whitespace that makes the application feel unfinished.
+- Avoid excessive information density.
+- Use grids only when they improve organization.
+- Use lists, tables, simple text sections, and compact layouts when more appropriate than cards.
+- Use containers and panels only when they provide a meaningful structural purpose.
+- Maintain visual consistency without making every section mechanically identical.
+
+---
+
+## 5. REMOVE UNNECESSARY ANIMATIONS AND MOTION
+
+The website must be completely static by default.
+
+Do not use:
+
+- Entrance animations.
+- Fade-in animations.
+- Slide-in animations.
+- Scroll-triggered animations.
+- Parallax effects.
+- Floating animations.
+- Pulsating animations.
+- Bouncing elements.
+- Rotating decorative objects.
+- Animated backgrounds.
+- Animated gradient backgrounds.
+- Particle animations.
+- Continuous looping animations.
+- Animated icons for decoration.
+- Hover animations that move, enlarge, rotate, or distort elements.
+- Animated loading effects that are unnecessary.
+- Smooth scrolling added merely for aesthetic purposes.
+- Transition effects applied indiscriminately to every element.
+- Motion-based attention-grabbing effects.
+
+Do not use animation libraries for decorative purposes.
+
+Interactions should be immediate and predictable.
+
+If motion is absolutely necessary to communicate a meaningful functional state, use the minimum possible motion and respect the user's reduced-motion settings.
+
+The default experience must not depend on animation.
+
+---
+
+## 6. BUTTONS, INTERACTIONS AND UI BEHAVIOR
+
+- Every button must perform its actual intended action.
+- Never create decorative buttons that do nothing.
+- Never create fake navigation links.
+- Never create clickable elements without a meaningful destination or action.
+- Never use a button as a placeholder for unfinished functionality.
+- Never make a button display a fake success message when the underlying action has not occurred.
+- Do not use generic CTA text such as "Learn More", "Get Started", "Submit", "Click Here" or "Explore" without contextual meaning.
+- Use action-specific labels such as "Create Account", "Save Changes", "Generate Report", "Start Interview", "Download File", or "Verify Email".
+- Prevent duplicate submissions.
+- Provide appropriate loading, success, failure, empty, disabled and validation states.
+- Ensure interactions work with keyboard input.
+- Make interactive elements distinguishable from static text.
+- Use appropriate button, input, link, select, checkbox and form semantics.
+- Do not create excessively complicated interaction patterns.
+- Do not require users to click through unnecessary steps.
+- Avoid unexpected popups, modals and confirmation dialogs.
+- Use confirmation dialogs only for meaningful destructive or irreversible actions.
+- Ensure modals are accessible, dismissible where appropriate, and do not trap users incorrectly.
+- Do not use alerts as a substitute for proper UI feedback.
+- Ensure navigation actually works.
+- Ensure the browser Back and Forward buttons behave appropriately.
+- Preserve relevant form data when appropriate.
+- Avoid resetting user data unexpectedly.
+
+All functionality must be implemented, not merely visually simulated.
+
+---
+
+## 7. RESPONSIVE DESIGN — NOT JUST A DESKTOP SCREENSHOT
+
+The application must work properly on:
+
+- Mobile phones.
+- Small mobile screens.
+- Tablets.
+- Laptops.
+- Desktop screens.
+- Large desktop screens.
+
+Do not simply shrink the desktop interface.
+
+- Design responsive layouts deliberately.
+- Ensure navigation works on mobile.
+- Avoid oversized desktop-only sidebars.
+- Ensure buttons remain usable on touchscreens.
+- Ensure forms fit mobile screens.
+- Prevent text overflow.
+- Prevent horizontal scrolling unless explicitly justified.
+- Ensure tables have a usable mobile presentation.
+- Avoid tiny clickable targets.
+- Avoid elements overlapping at different screen sizes.
+- Do not hide essential functionality on mobile.
+- Maintain appropriate spacing and typography across breakpoints.
+- Test portrait and landscape layouts where applicable.
+- Avoid relying on hover for essential mobile functionality.
+
+Responsive behavior must be tested, not assumed.
+
+---
+
+## 8. COPY, CONTENT AND MESSAGING
+
+Do not use:
+
+- Generic AI marketing language.
+- Buzzwords such as "Revolutionizing", "Empowering", "Seamless", "Next-generation", "Cutting-edge", "Unlock your potential", "Innovative solution", "Transform your workflow", or "Harness the power of AI" unless they are genuinely necessary and specific.
+- Filler paragraphs.
+- Repeated descriptions of the same feature.
+- Generic feature lists.
+- Fake testimonials.
+- Fake reviews.
+- Fake customer names.
+- Fake company logos.
+- Fake statistics.
+- Fabricated user activity.
+- Fabricated achievements.
+- Fake notifications.
+- Fake usage data.
+- Fake ratings.
+- Fake pricing information.
+- Placeholder content presented as real content.
+- Lorem ipsum in a finished application.
+- Generic empty-state text that tells users nothing.
+- Repeated marketing slogans.
+
+Use clear, specific and concise language.
+
+Explain what the product actually does, what users can accomplish, and what happens when they use it.
+
+Do not exaggerate capabilities.
+
+Do not claim that a feature exists if it has not been implemented.
+
+Do not invent information to make a dashboard, landing page or application look populated.
+
+If real data is unavailable, clearly distinguish demo data from actual data.
+
+---
+
+## 9. LAYOUT AND INFORMATION ARCHITECTURE
+
+- Do not blindly follow a template.
+- Do not add sections just because they are standard in AI-generated websites.
+- Do not turn every piece of information into a card.
+- Do not create card grids for information that is better presented as a table, list, form, text section or compact panel.
+- Do not place every section inside a bordered container.
+- Do not create multiple nested panels unnecessarily.
+- Avoid repetitive layouts that make every page feel like a copy of the previous one.
+- Establish a clear hierarchy of information.
+- Make the primary task obvious.
+- Prioritize the most useful content.
+- Remove unnecessary content.
+- Avoid excessive navigation items.
+- Avoid unnecessary tabs.
+- Avoid unnecessarily complicated menus.
+- Avoid multiple competing CTAs.
+- Avoid excessive dashboard widgets.
+- Avoid charts without meaningful data.
+- Avoid information that does not help the user complete a task.
+- Use contextual navigation and page layouts.
+
+The interface should be designed around the user's actual workflow, not around a predefined template.
+
+---
+
+## 10. ICONS AND GRAPHICS
+
+- Use a consistent icon library.
+- Do not mix several icon styles.
+- Do not use emoji as a replacement for professional UI icons.
+- Do not use icons when text is clearer.
+- Do not create random decorative icons.
+- Avoid oversized icons that consume unnecessary space.
+- Avoid using icons that do not accurately represent their function.
+- Ensure icons have appropriate accessibility labels when necessary.
+- Avoid fake logos.
+- Do not generate meaningless branding graphics.
+- Avoid using AI-generated illustrations merely to fill space.
+
+Every visual element must have a purpose.
+
+---
+
+## 11. AUTHENTICATION AND ACCESS CONTROL SECURITY
+
+Treat the application as a real security-sensitive product.
+
+Implement and verify:
+
+- Server-side authentication.
+- Server-side authorization.
+- Proper role-based access control.
+- Ownership checks for every protected resource.
+- Secure account registration.
+- Secure login.
+- Secure logout.
+- Secure session handling.
+- Secure password hashing using an appropriate modern password-hashing algorithm.
+- Secure password reset workflows.
+- Secure email verification.
+- Secure OTP and 2FA verification.
+- Proper token expiration.
+- Proper session expiration.
+- Session invalidation after logout.
+- Protection against session fixation.
+- Protection against brute-force attacks.
+- Rate limits for authentication endpoints.
+- Protection against account enumeration where appropriate.
+- Secure handling of authentication errors.
+- Properly enforced admin permissions.
+
+Never trust a user's role, account ID, permissions, ownership, or authentication state supplied by the browser.
+
+Never allow a newly registered user to obtain administrative privileges through registration data or client-side manipulation.
+
+Never rely on hidden UI elements, disabled buttons, frontend routing or client-side checks as security controls.
+
+---
+
+## 12. IDOR, RESOURCE OWNERSHIP AND URL MANIPULATION
+
+Protect all resources from unauthorized access.
+
+- Verify ownership on the server for every request.
+- Verify authorization for every individual resource.
+- Do not rely on URL IDs to determine access permissions.
+- Do not trust user-supplied account IDs.
+- Do not assume that unguessable identifiers are sufficient security.
+- Prevent unauthorized access to another user's profile, files, orders, conversations, payments, records, settings or private content.
+- Enforce tenant and organization isolation where applicable.
+- Prevent privilege escalation.
+- Ensure administrative endpoints require verified administrative permissions.
+- Ensure authorization checks are applied consistently across APIs and database operations.
+
+Changing a URL, request body, query parameter, identifier or frontend state must never grant unauthorized access.
+
+---
+
+## 13. PAYMENT, ORDER AND BUSINESS LOGIC SECURITY
+
+- Never trust prices sent from the browser.
+- Calculate prices server-side using trusted database records.
+- Validate product availability server-side.
+- Validate quantity server-side.
+- Reject zero or negative quantities unless explicitly supported by the business logic.
+- Validate discounts server-side.
+- Validate coupon eligibility server-side.
+- Prevent duplicate coupon redemption.
+- Prevent coupon abuse.
+- Prevent replay of one-time operations.
+- Prevent duplicate orders.
+- Prevent duplicate payment processing.
+- Prevent users from marking payments as completed themselves.
+- Verify payment status using trusted payment-provider verification.
+- Verify payment signatures where applicable.
+- Ensure payment amounts match the actual server-calculated order totals.
+- Ensure order state transitions are validated server-side.
+- Prevent unauthorized order modification.
+- Prevent race conditions in payment, inventory, coupon redemption and order processing.
+- Use transactions and appropriate concurrency controls.
+- Implement idempotency for sensitive operations where appropriate.
+- Never expose payment secrets in the browser.
+- Do not fake payment confirmation.
+- Do not simulate a payment as successful in production.
+
+---
+
+## 14. API SECURITY AND DATA PROTECTION
+
+- Never expose private API keys in frontend code.
+- Never expose database credentials.
+- Never expose server secrets.
+- Never expose private environment variables.
+- Never expose privileged tokens in browser storage or client bundles.
+- Never expose sensitive backend information through error messages.
+- Do not return unnecessary personal data.
+- Do not expose internal database structures.
+- Do not expose private records through API responses.
+- Do not trust frontend filtering as data protection.
+- Enforce data permissions on the server.
+- Validate every API request.
+- Restrict API access according to permissions.
+- Use appropriate HTTP methods.
+- Avoid overly permissive CORS policies.
+- Protect sensitive endpoints.
+- Implement rate limiting where necessary.
+- Use secure headers.
+- Prevent sensitive information from appearing in logs.
+- Protect sensitive data in transit.
+- Protect sensitive data at rest where applicable.
+- Avoid storing sensitive information unnecessarily.
+- Ensure API error responses do not expose stack traces or internal implementation details.
+
+---
+
+## 15. INPUT VALIDATION AND INJECTION PROTECTION
+
+Validate and safely handle every user-controlled input.
+
+Protect against:
+
+- SQL injection.
+- NoSQL injection.
+- Cross-site scripting (XSS).
+- Command injection.
+- Path traversal.
+- Server-side request forgery (SSRF).
+- HTML injection.
+- Template injection.
+- Unsafe deserialization.
+- Improper input handling.
+- Header injection.
+- Malicious URL handling.
+- Unsafe redirects.
+- Cross-site request forgery (CSRF), where applicable.
+- Injection through filenames.
+- Injection through usernames.
+- Injection through messages, comments, forms and search fields.
+
+Use parameterized database queries.
+
+Use appropriate contextual output encoding.
+
+Use safe APIs and frameworks.
+
+Do not rely exclusively on regular expressions or frontend validation.
+
+Do not blindly sanitize all inputs in a way that destroys legitimate user data.
+
+Validate data according to its intended type, context and business rules.
+
+---
+
+## 16. AI AND LLM SECURITY
+
+If the application contains AI functionality:
+
+- Treat user inputs, uploaded documents, retrieved content and external content as untrusted.
+- Protect against prompt injection.
+- Do not allow user input to override system-level instructions or application security rules.
+- Do not allow an AI model to independently grant privileges.
+- Do not allow the AI model to determine permissions without server-side validation.
+- Do not allow AI outputs to execute as code.
+- Do not directly execute generated SQL, shell commands, scripts or arbitrary code.
+- Validate AI-generated structured output before using it.
+- Use strict schemas for structured outputs.
+- Restrict AI tools and function calls according to server-side permissions.
+- Do not expose internal prompts, credentials or private system configuration.
+- Avoid unnecessary access to private user data.
+- Ensure AI tools cannot access unauthorized resources.
+- Validate AI-generated URLs and external requests where applicable.
+- Prevent unauthorized tool execution.
+- Limit model usage to prevent abuse.
+- Apply rate limits, usage quotas and budget controls.
+- Handle model failures gracefully.
+- Do not present hallucinated AI output as verified fact.
+- Clearly distinguish AI-generated content when appropriate.
+- Do not assume AI output is safe merely because it comes from the model.
+
+AI functionality must operate within the application's actual security boundaries.
+
+---
+
+## 17. FILE UPLOAD AND FILE ACCESS SECURITY
+
+- Validate file type using more than the filename extension.
+- Validate file size.
+- Validate file content where appropriate.
+- Reject unsupported file types.
+- Do not trust MIME types supplied by the client.
+- Prevent executable uploads where they are not required.
+- Prevent malicious file uploads.
+- Prevent path traversal.
+- Prevent unauthorized file access.
+- Do not use user-supplied filenames directly as filesystem paths.
+- Use safe filename handling.
+- Store uploads outside executable web directories where appropriate.
+- Use controlled file storage.
+- Enforce file ownership and access permissions.
+- Prevent users from accessing another user's uploaded files.
+- Scan files for malware where applicable.
+- Do not expose server directories.
+- Prevent uploaded files from being executed.
+- Protect against oversized uploads and resource exhaustion.
+- Use secure download handling.
+
+---
+
+## 18. SERVER, INFRASTRUCTURE AND ABUSE PREVENTION
+
+- Protect against denial-of-service and resource-exhaustion risks.
+- Apply rate limits to sensitive and resource-intensive endpoints.
+- Use request size limits.
+- Use timeouts.
+- Avoid unrestricted loops and unbounded operations.
+- Avoid expensive requests triggered without controls.
+- Protect database connections.
+- Handle concurrency safely.
+- Prevent uncontrolled memory usage.
+- Avoid unnecessary background jobs.
+- Validate and limit user-controlled workloads.
+- Protect server endpoints from abuse.
+- Do not expose internal ports or services unnecessarily.
+- Do not expose debug endpoints in production.
+- Do not expose development server configurations in production.
+- Do not leave unnecessary services running.
+- Do not expose stack traces to end users.
+- Ensure server error handling does not crash the entire application.
+- Log errors safely.
+- Avoid logging credentials, tokens or sensitive personal data.
+
+---
+
+## 19. DATABASE AND CODE QUALITY
+
+- Use a clean, maintainable architecture.
+- Avoid unnecessary abstraction.
+- Avoid excessively complicated code.
+- Avoid giant components.
+- Avoid giant files containing the entire application.
+- Avoid duplicated logic.
+- Avoid unnecessary dependencies.
+- Avoid installing packages merely to achieve trivial functionality.
+- Avoid abandoned or insecure packages.
+- Avoid hardcoded secrets.
+- Avoid hardcoded user-specific data.
+- Avoid inconsistent naming.
+- Avoid unused variables, functions and imports.
+- Avoid unnecessary API calls.
+- Avoid unnecessary database queries.
+- Avoid inefficient database operations.
+- Use appropriate database indexes.
+- Use migrations where applicable.
+- Use proper error handling.
+- Use typed interfaces where supported.
+- Use consistent coding conventions.
+- Keep the architecture understandable.
+- Separate business logic, data access, presentation and security-sensitive operations.
+- Do not overengineer a simple feature.
+- Do not underengineer security-critical functionality.
+- Do not leave TODOs, mock implementations or unfinished features in the final product unless explicitly requested.
+- Do not pretend unfinished code is production-ready.
+
+---
+
+## 20. ACCESSIBILITY AND USABILITY
+
+- Ensure keyboard accessibility.
+- Use proper semantic HTML.
+- Ensure forms have labels.
+- Ensure buttons and links are distinguishable.
+- Maintain readable contrast.
+- Avoid reliance on color alone.
+- Provide appropriate error messages.
+- Provide clear validation feedback.
+- Make focus states visible.
+- Use appropriate screen-reader labels.
+- Avoid inaccessible custom controls.
+- Avoid unnecessary keyboard traps.
+- Respect reduced-motion preferences.
+- Ensure reasonable touch target sizes.
+- Avoid unnecessarily complicated interactions.
+- Make the application understandable without requiring users to guess.
+
+---
+
+## 21. PERFORMANCE
+
+- Avoid unnecessarily large JavaScript bundles.
+- Avoid excessive dependencies.
+- Avoid loading unnecessary libraries.
+- Avoid excessive network requests.
+- Avoid redundant API calls.
+- Optimize images.
+- Avoid oversized assets.
+- Avoid unnecessary re-renders.
+- Avoid expensive operations on every interaction.
+- Avoid loading every feature simultaneously if it is not required.
+- Use appropriate caching.
+- Use pagination or limits for large datasets.
+- Avoid rendering massive datasets without appropriate handling.
+- Keep the interface responsive.
+- Ensure loading states are appropriate.
+- Avoid unnecessary client-side processing for tasks that belong on the server.
+- Do not sacrifice security for performance.
+
+---
+
+## 22. REMOVE FAKE FUNCTIONALITY
+
+The following are unacceptable in a finished application:
+
+- Fake login.
+- Fake registration.
+- Fake authentication.
+- Fake admin access.
+- Fake payment processing.
+- Fake API calls.
+- Fake database operations.
+- Fake upload functionality.
+- Fake notifications presented as real.
+- Fake AI responses when an actual AI integration is required.
+- Hardcoded dashboard statistics presented as real.
+- Mock data presented as live data.
+- Buttons that merely change their text without performing the intended action.
+- Forms that do not save data.
+- Links pointing to "#" as placeholders.
+- Features that only work in a screenshot.
+- Features that only work on one screen size.
+- Features that silently fail.
+- Unfinished features disguised as complete.
+
+If a feature is not implemented, clearly state that it is not implemented instead of pretending it works.
+
+---
+
+## 23. TESTING BEFORE FINAL DELIVERY
+
+Do not stop after generating the code or after the website looks visually correct.
+
+Test the application.
+
+Perform, where applicable:
+
+- Build verification.
+- Type checking.
+- Linting.
+- Unit testing.
+- Integration testing.
+- API testing.
+- Authentication testing.
+- Authorization testing.
+- Resource ownership testing.
+- Form validation testing.
+- Error handling testing.
+- Responsive testing.
+- Mobile testing.
+- Keyboard accessibility testing.
+- Payment workflow testing.
+- Database operation testing.
+- Upload testing.
+- Security testing.
+- AI integration testing.
+- Performance checks.
+- Browser console checks.
+- Network request checks.
+- Testing for broken navigation.
+- Testing for nonfunctional buttons.
+- Testing for incomplete workflows.
+
+Test both successful and unsuccessful workflows.
+
+Test boundary cases.
+
+Test malformed inputs.
+
+Test unauthorized requests.
+
+Test repeated requests.
+
+Test resource ownership.
+
+Test business logic.
+
+Test different user roles.
+
+Test the application on multiple screen sizes.
+
+Do not claim a test passed if it was not actually executed.
+
+---
+
+## 24. FINAL DESIGN PHILOSOPHY
+
+The final website must follow this philosophy:
+
+- Clean, restrained and purposeful design.
+- A 4px-based spacing system.
+- Strong typography hierarchy.
+- One primary accent color.
+- Real and specific content.
+- Minimal decoration.
+- No unnecessary animation.
+- No generic AI aesthetics.
+- No fake functionality.
+- No fake data presented as real.
+- No excessive cards.
+- No unnecessary gradients.
+- No excessive rounded corners.
+- No excessive shadows.
+- No generic AI copy.
+- No predictable template layouts.
+- Functional interactions.
+- Responsive layouts.
+- Accessible UI.
+- Secure backend.
+- Proper server-side validation.
+- Proper authorization.
+- Maintainable code.
+- Tested functionality.
+- Clear user workflows.
+
+The website should look like a deliberately designed, real software product — not an AI-generated template.
+
+Prioritize clarity, usability, reliability, security, visual restraint, originality and functional completeness over visual gimmicks.
+
+Do not merely follow these rules aesthetically. Implement them technically and verify them.
+
+If a requirement conflicts with the actual functionality, security or accessibility of the application, prioritize security, functionality and accessibility over decoration.
