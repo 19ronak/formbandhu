@@ -1,6 +1,0 @@
-{
-  "name": "FormBandhu",
-  "description": "A configurable multilingual framework for guided public-service application preparation, physical-form assistance, and user-approved browser-assisted portal transfer.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
